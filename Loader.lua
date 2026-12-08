@@ -2,7 +2,7 @@ if not game:IsLoaded() then
     game.Loaded:Wait()
 end
 
-local BASE = "https://raw.githubusercontent.com/WAEXETH/RubyHub.luau/refs/heads/main/"
+local BASE = "https://raw.githubusercontent.com/WAEXETH/LubyHub.luau/refs/heads/main/"
 
 local SAKURA_FALLBACK = true
 
