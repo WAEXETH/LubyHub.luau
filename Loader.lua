@@ -26,7 +26,7 @@ print("[Luby Hub] PlaceId:", game.PlaceId, "| GameId:", game.GameId, "| ชื�
 
 local function detect()
     local entry = Maps[game.PlaceId] or Maps[game.GameId]
-    if entry then return entry, "ตรงกับ PlaceId/GameId" end
+    if entry then return entry, "ตรงกับ PlaceId" end
 
     if type(gameName) == "string" and gameName:lower():find("sakura", 1, true) then
         return SAKURA, "ตรงกับชื่อเกม"
@@ -41,13 +41,13 @@ end
 local entry, reason = detect()
 
 if not entry then
-    warn("[Luby Hub] แมพนี้ยังไม่รองรับ | PlaceId:", game.PlaceId, "| ชื่อเกม:", gameName)
+    warn("[Luby Hub] ไม่รองรับ | PlaceId:", game.PlaceId, "| เกม:", gameName)
     return
 end
 
 local ok, src = pcall(game.HttpGet, game, BASE .. entry.file)
 if not ok then
-    warn("[Luby Hub] โหลดสคริปต์ไม่สำเร็จ:", src)
+    warn("[Luby Hub] โหลดไม่สำเร็จ:", src)
     return
 end
 
