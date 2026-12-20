@@ -4,7 +4,6 @@ end
 
 local BASE = "https://raw.githubusercontent.com/WAEXETH/LubyHub.luau/refs/heads/main/"
 
--- false = แมพที่ไม่รู้จักจะไม่รันอะไร (แนะนำตอนนี้)
 local SAKURA_FALLBACK = false
 
 local SAKURA = { name = "Sakura Stand", file = "SakuraStand.lua" }
